@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    margin-bottom: 5px;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+#new-task-form {
+    margin-top: 20px;
+}
+
+#new-task-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#new-task-form input[type="text"],
+#new-task-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+#new-task-form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+#completed-tasks {
+    margin-top: 30px;
+}
+
+#completed-task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#completed-task-list li {
+    margin-bottom: 5px;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
